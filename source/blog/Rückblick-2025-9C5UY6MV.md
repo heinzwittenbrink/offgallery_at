@@ -1,8 +1,6 @@
 ---
 tags: []
 parent: ""
-collections:
-    - '2. off_gallery'
 $version: 92987
 $libraryID: 1
 $itemKey: 9C5UY6MV

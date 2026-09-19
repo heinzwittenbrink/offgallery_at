@@ -25,19 +25,18 @@
   },
   "homepage": "https://github.com/heinzwittenbrink/offgallery_at#readme",
   "dependencies": {
-    "@11ty/eleventy-plugin-rss": "^1.2.0",
-    "@11ty/eleventy-upgrade-help": "^2.0.5",
-    "debug": "^4.3.4",
+    "@11ty/eleventy-plugin-rss": "^3.0.0",
+    "debug": "^4.4.3",
     "fast-glob": "^3.2.12",
-    "lit": "^3.0.0",
-    "luxon": "^3.0.3",
+    "lit": "^3.3.3",
+    "luxon": "^3.7.2",
     "markdown-it-replace-link": "^1.2.1"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.0",
-    "@11ty/eleventy-img": "^4.0.2",
-    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy-img": "^7.0.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
     "eleventy-plugin-rollup": "^1.3.0",
-    "rollup": "^4.1.4"
+    "rollup": "^4.63.3"
   }
 }

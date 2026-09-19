@@ -2,6 +2,7 @@
 title: |-
   Mariana Pende / Lana Stojićević / Bojan Mrđenović: Grauzonen
 permalink: /ausstellungen/2023/grauzonen/opening
+eleventyAllowMissingExtension: true
 redirectFrom: /grauzonen/vernissage/
 author: Heinz Wittenbrink
 eventtype: "Eröffnung"
@@ -55,5 +56,4 @@ Wir möchten in der Ausstellung auch danach fragen, welche Beziehungen zwischen 
 </br>
 </br>
 Bild: (c) Lana Stojićević, Bojan Mrđenović, Marijana Pende
-
 

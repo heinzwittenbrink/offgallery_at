@@ -4,6 +4,7 @@ title: |-
 author: Heinz Wittenbrink
 eventtype: "Open Call"
 permalink: /ausstellungen/2024/rewilding-the-city/open-call
+eleventyAllowMissingExtension: true
 tags:
 - blog
 date: "2024-05-23"

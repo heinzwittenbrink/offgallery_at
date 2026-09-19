@@ -1,7 +1,7 @@
 const { DateTime } = require("luxon");
-const pluginRss = require("@11ty/eleventy-plugin-rss");
+const pluginRss = require("@11ty/eleventy-plugin-rss").default;
 const fg = require("fast-glob");
-const Image = require("@11ty/eleventy-img");
+const Image = require("@11ty/eleventy-img").default;
 const path = require("path");
 const rollupPlugin = require("eleventy-plugin-rollup");
 const resolve = require("@rollup/plugin-node-resolve");
@@ -120,7 +120,7 @@ module.exports = function (eleventyConfig) {
         const extension = path.extname(src);
         const name = path.basename(src, extension);
 
-        return `${name}-${width}w.${id}.${format}`;
+        return `${name.replace(/\s+/g, "-")}-${width}w.${id}.${format}`;
       },
       urlPath: "/assets/pics",
     });
@@ -217,5 +217,3 @@ var md = require('markdown-it')({
         return link + "?c=" + Date.now();
     }
 })
-
-
