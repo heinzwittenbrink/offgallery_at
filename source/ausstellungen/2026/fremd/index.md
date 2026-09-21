@@ -1,6 +1,8 @@
 ---
 title: "Fremd"
-permalink: /ausstellungen/2026/fremd/
+# Entwurf: Zum Veröffentlichen diese beiden Zeilen entfernen.
+permalink: false
+eleventyExcludeFromCollections: true
 author: Heinz Wittenbrink
 tags:
 - ausstellung
