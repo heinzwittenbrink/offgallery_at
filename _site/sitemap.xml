@@ -1015,4 +1015,10 @@
             <changefreq>weekly</changefreq>
         </url>
     
+        <url>
+            <loc>https://offgallery.at/ausstellungen/2026/so_happy_you_are_here/</loc>
+            <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+            <changefreq>weekly</changefreq>
+        </url>
+    
 </urlset>
